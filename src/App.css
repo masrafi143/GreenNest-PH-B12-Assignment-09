@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-primary: #f4f6ed;
+  --color-secondary: #2e4f3f;
+  --color-base-200: #F9F8F6;
+  --color-base-300: #7CA982;
+  --color-accent: #efeadf;
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "plantId": 1,
+    "plantName": "Snake Plant",
+    "category": "Air Purifier",
+    "price": 18,
+    "rating": 4.8,
+    "availableStock": 10,
+    "careLevel": "Easy",
+    "description": "The Snake Plant, also known as Mother-in-Law’s Tongue, is one of the easiest indoor plants to care for. It naturally filters toxins from the air, making your home environment cleaner and healthier. Its tall, upright leaves with green and yellow patterns make it perfect for modern interiors. This hardy plant thrives in low light and requires minimal watering — ideal for busy people or first-time plant owners.",
+    "image": "https://www.plantvine.com/plants/essentials-1.jpg",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 2,
+    "plantName": "ZZ Plant",
+    "category": "Low Light",
+    "price": 22,
+    "rating": 4.7,
+    "availableStock": 8,
+    "careLevel": "Easy",
+    "description": "The ZZ Plant is famous for its glossy, waxy green leaves that bring a natural shine to any corner of your home or office. It’s incredibly resilient and can tolerate neglect, drought, and low light conditions. This plant stores water in its rhizomes, allowing it to survive even if you forget to water it for weeks. It’s the ultimate choice for low-maintenance plant lovers who still want a lush, tropical vibe indoors.",
+    "image": "https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1716481819-screenshot-2024-05-23-at-12-30-01-pm-664f6f0e25f7d.png?crop=1xw:0.9959216965742251xh;center,top&resize=980:*",
+    "providerName": "GreenCorner"
+  },
+  {
+    "plantId": 3,
+    "plantName": "Fiddle Leaf Fig",
+    "category": "Decorative",
+    "price": 65,
+    "rating": 4.3,
+    "availableStock": 4,
+    "careLevel": "Medium",
+    "description": "The Fiddle Leaf Fig is a stunning statement plant known for its large, violin-shaped leaves and rich green color. It brings a modern, elegant touch to living rooms, offices, or hallways. This plant prefers bright, indirect sunlight and regular watering when the topsoil feels dry. With proper care, it can grow tall and graceful, transforming any space into a mini indoor jungle. Perfect for plant enthusiasts who love decorative greenery with a bold presence.",
+    "image": "https://hips.hearstapps.com/hmg-prod/images/urban-jungle-royalty-free-image-1738684565.pjpeg?crop=0.668xw:1.00xh;0.105xw,0&resize=360:*",
+    "providerName": "Leaf & Co."
+  },
+  {
+    "plantId": 4,
+    "plantName": "Pothos",
+    "category": "Trailing",
+    "price": 12,
+    "rating": 4.6,
+    "availableStock": 15,
+    "careLevel": "Easy",
+    "description": "Pothos, often called the Money Plant, is a fast-growing and low-maintenance vine that thrives in almost any indoor environment. Its heart-shaped leaves and beautiful trailing stems make it perfect for shelves, desks, or hanging baskets. It grows well in both low and bright indirect light and only needs watering when the soil dries out. Pothos is also known for its air-purifying qualities, making it both decorative and practical for your home.",
+    "image": "https://i.pinimg.com/originals/fd/32/f4/fd32f4a98a8d50fceb3f3d29bf67a614.jpg",
+    "providerName": "HomeSprout"
+  },
+  {
+    "plantId": 5,
+    "plantName": "Monstera Deliciosa",
+    "category": "Statement",
+    "price": 48,
+    "rating": 4.5,
+    "availableStock": 6,
+    "careLevel": "Medium",
+    "description": "The Monstera Deliciosa, also known as the Swiss Cheese Plant, is one of the most iconic indoor plants thanks to its large, split leaves. It adds an instant tropical feel to your home and thrives in bright, indirect light with occasional misting. This plant loves humidity and well-drained soil. As it matures, its leaves develop the characteristic holes that make it so popular among plant lovers. Perfect for adding a lush, dramatic centerpiece to any room.",
+    "image": "https://imgs.search.brave.com/WSANadTI5CFlG8EXpg3a8DOBHuRIiHZeifHAuAm7TZU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9kYW0u/dGhkc3RhdGljLmNv/bS9jb250ZW50L3By/b2R1Y3Rpb24vY3No/ZlFlQ3hrMjVheVAx/V3NwQ1RuUS9jbU1E/Nl9uNjV0Qm1ReTVO/OVpaSldnL09yaWdp/bmFsJTIwZmlsZS85/LWVhc3ktaW5kb29y/LXZpbmUtcGxhbnRz/LXNlY3Rpb24tNS5q/cGc",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 6,
+    "plantName": "Peace Lily",
+    "category": "Flowering",
+    "price": 25,
+    "rating": 4.4,
+    "availableStock": 9,
+    "careLevel": "Easy",
+    "description": "The Peace Lily is a graceful indoor plant admired for its glossy leaves and elegant white blooms. It thrives in moderate light and enjoys consistently moist soil without becoming waterlogged. Beyond its beauty, it’s a natural air purifier that removes harmful toxins from indoor spaces. When cared for properly, the Peace Lily rewards you with long-lasting blooms and vibrant foliage, symbolizing peace, purity, and calm in your living space.",
+    "image": "https://hips.hearstapps.com/hmg-prod/images/colorful-exotic-caladium-plants-in-flower-pots-royalty-free-image-1723738296.jpg?crop=0.668xw:1.00xh;0.122xw,0&resize=360:*",
+    "providerName": "BloomHouse"
+  }
+]
