@@ -18,12 +18,15 @@ const Navbar = () => {
       <NavLink to={"/"}>Home</NavLink>
       <NavLink to={"/plants"}>Plants</NavLink>
       <NavLink to={"/profile"}>My Profile</NavLink>
+      <NavLink to={"/about-us"}>About us</NavLink>
+      <NavLink to={"/contact"}>Contacts</NavLink>
+      <NavLink to={"/privacy-policy"}>Privacy policy</NavLink>
     </div>
     </>
   );
   return (
-    <div>
-      <nav  className=" bg-base-200 shadow-sm">
+    <div className="sticky top-0 z-50 w-full">
+      <nav  className=" bg-base-200 shadow-sm ">
         <div  className="navbar w-11/12 mx-auto">
           <div className="navbar-start">
             <div className="dropdown">

@@ -6,7 +6,7 @@ import { Navigation, Autoplay } from "swiper/modules";
 
 const Hero = () => {
   return (
-    <div className="w-full h-[80vh]">
+    <div className="w-full h-[50vh]">
       <Swiper
         modules={[Navigation, Autoplay]}
         autoplay={{ delay: 2500 }}
@@ -16,7 +16,7 @@ const Hero = () => {
       >
         {/* Slide 1 */}
         <SwiperSlide>
-          <div className="flex flex-col justify-center items-center h-[80vh] bg-[url('https://img.freepik.com/premium-photo/close-up-green-plant-against-black-background_1048944-6976786.jpg?semt=ais_hybrid&w=740&q=80')] bg-cover bg-center text-white text-center px-4">
+          <div className="flex flex-col justify-center items-center h-[50vh] bg-[url('https://img.freepik.com/premium-photo/close-up-green-plant-against-black-background_1048944-6976786.jpg?semt=ais_hybrid&w=740&q=80')] bg-cover bg-center text-white text-center px-4">
             <h1 className="text-4xl md:text-6xl font-extrabold drop-shadow-lg">
               Nature at Your Fingertips
             </h1>
@@ -28,7 +28,7 @@ const Hero = () => {
 
         {/* Slide 2 */}
         <SwiperSlide>
-          <div className="flex flex-col justify-center items-center h-[80vh] bg-[url('https://images.unsplash.com/photo-1530049478161-0780526964f4?ixlib=rb-4.1.0&fm=jpg&q=60&w=3000')] bg-cover bg-center text-white text-center px-4">
+          <div className="flex flex-col justify-center items-center h-[50vh] bg-[url('https://images.unsplash.com/photo-1530049478161-0780526964f4?ixlib=rb-4.1.0&fm=jpg&q=60&w=3000')] bg-cover bg-center text-white text-center px-4">
             <h1 className="text-4xl md:text-6xl font-extrabold drop-shadow-lg">
               Grow Happiness
             </h1>
@@ -40,7 +40,7 @@ const Hero = () => {
 
         {/* Slide 3 */}
         <SwiperSlide>
-          <div className="flex flex-col justify-center items-center h-[80vh] bg-[url('https://img.freepik.com/free-photo/top-view-dark-purple-leaves-with-green-margins_181624-21269.jpg?semt=ais_hybrid&w=740&q=80')] bg-cover bg-center text-white text-center px-4">
+          <div className="flex flex-col justify-center items-center h-[50vh] bg-[url('https://img.freepik.com/free-photo/top-view-dark-purple-leaves-with-green-margins_181624-21269.jpg?semt=ais_hybrid&w=740&q=80')] bg-cover bg-center text-white text-center px-4">
             <h1 className="text-4xl md:text-6xl font-extrabold drop-shadow-lg">
               Bring Nature Home
             </h1>

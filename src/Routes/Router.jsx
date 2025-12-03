@@ -9,6 +9,10 @@ import MyProfile from "../Pages/MyProfile";
 import Plants from "../Pages/Plants";
 import PrivateRoutes from "./PrivateRoutes";
 import Loading from "../Pages/Loading";
+import ErrorPage from "../Pages/Error404/ErrorPage";
+import AboutUs from "../Pages/AboutUs/AboutUs";
+import ContactUs from "../Pages/ContactUs/ContactUs";
+import PrivacyPolicy from "../Pages/PrivacyPolicy/PrivacyPolicy";
 
 export const router = createBrowserRouter([
   {
@@ -30,9 +34,9 @@ export const router = createBrowserRouter([
       {
         path: "plants/:id",
         element: (
-          <PrivateRoutes>
+
             <PlantDetails />
-          </PrivateRoutes>
+
         ),
         loader: () => fetch("/plantsData.json"),
         hydrateFallbackElement: <Loading/>
@@ -46,6 +50,18 @@ export const router = createBrowserRouter([
         ),
       },
       {
+        path: "about-us",
+        Component: AboutUs,
+      },
+      {
+        path: "contact",
+        Component: ContactUs,
+      },
+      {
+        path: "privacy-policy",
+        Component: PrivacyPolicy,
+      },
+      {
         path: "login",
         Component: Login,
       },
@@ -53,10 +69,10 @@ export const router = createBrowserRouter([
         path: "register",
         Component: SignUp,
       },
-      {
-        path: "*",
-        element: <h2>error 404</h2>,
-      },
     ],
+  },
+  {
+    path: "*",
+    Component: ErrorPage,
   },
 ]);
